@@ -34,7 +34,7 @@
 		"eslint-plugin-svelte": "^3.24.1",
 		"flowbite": "^5.0.0",
 		"flowbite-svelte": "^1.33.1",
-		"jsdom": "^31.2.0",
+		"jsdom": "^31.3.0",
 		"svelte": "^5.60.2",
 		"svelte-check": "^4.8.0",
 		"tailwindcss": "^4.3.5",
