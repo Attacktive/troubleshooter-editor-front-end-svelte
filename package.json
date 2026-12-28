@@ -34,7 +34,7 @@
 		"svelte-check": "^4.8.2",
 		"tailwindcss": "^4.3.5",
 		"tslib": "^2.9.1",
-		"vite": "^8.4.5",
+		"vite": "^8.4.6",
 		"vitest": "^5.1.2"
 	}
 }
